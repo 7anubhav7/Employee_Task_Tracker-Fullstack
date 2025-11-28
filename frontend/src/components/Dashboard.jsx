@@ -39,29 +39,31 @@ const Dashboard = () => {
     <div>
       <h2 className="text-2xl font-bold mb-6">Dashboard Overview</h2>
 
-      {/* Summary Cards */}
-      <div className="grid grid-cols-1 md:grid-cols-3 gap-6 mb-8">
-        <div className="card text-center">
-          <h3 className="text-lg font-bold text-gray-600 mb-2">
+      {/* Summary Cards - Compact version */}
+      <div className="grid grid-cols-3 gap-4 mb-8">
+        <div className="card text-center p-4">
+          <h3 className="text-sm font-semibold text-gray-600 mb-1">
             Total Employees
           </h3>
-          <p className="text-3xl font-bold text-blue-600">
+          <p className="text-2xl font-bold text-blue-600">
             {summary.totals.employees}
           </p>
         </div>
 
-        <div className="card text-center">
-          <h3 className="text-lg font-bold text-gray-600 mb-2">Total Tasks</h3>
-          <p className="text-3xl font-bold text-green-600">
+        <div className="card text-center p-4">
+          <h3 className="text-sm font-semibold text-gray-600 mb-1">
+            Total Tasks
+          </h3>
+          <p className="text-2xl font-bold text-green-600">
             {summary.totals.tasks}
           </p>
         </div>
 
-        <div className="card text-center">
-          <h3 className="text-lg font-bold text-gray-600 mb-2">
+        <div className="card text-center p-4">
+          <h3 className="text-sm font-semibold text-gray-600 mb-1">
             Completion Rate
           </h3>
-          <p className="text-3xl font-bold text-purple-600">
+          <p className="text-2xl font-bold text-purple-600">
             {summary.totals.completionRate}%
           </p>
         </div>

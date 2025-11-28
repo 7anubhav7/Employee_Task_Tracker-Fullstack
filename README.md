@@ -73,6 +73,16 @@ Frontend (React) ↔ Backend (Express.js) ↔ Database (SQLite)
 └── README.md
 ```
 
+## Application Images
+
+![](images/img1.jpg)
+
+![](images/img2.jpg)
+
+![](images/img3.jpg)
+
+![](images/img4.jpg)
+
 ## Setup & Run Instructions
 
 ### Prerequisites
